@@ -2,7 +2,7 @@ Welcome to the installation-home-locator wiki!
 
 The Installation Home Locator is meant to be used as a utility to drop in to your application.
 It will return the directory where on the target machine your code has been installed.
-All this can, of course, be achieved with various starts scripts in bash or bat-files, but it's more fun
+All this can, of course, be achieved with various start scripts in bash or bat-files, but it's more fun
 doing it in pure Java.
 
 So how do I use this?
