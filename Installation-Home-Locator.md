@@ -8,23 +8,24 @@ doing it in pure Java.
 So how do I use this?
 It's easy! Include the jar file in your directory of third-party jars and add it to your classpath.
 
-In your application you only need to add method call:
+In your application you only need to add a few lines (or cram it together on one line if you like):
 
     import java.io.File;
     import se.javatomten.homelocator.*;
 
     public class MyApplication {
-        private final File homeDirectory;
-    :
+    
         public MyApplication () {
             // Option; Give a relative path to the directory you actually call home.
             // I.e. if the jar file is located in a subdirectory to your home directory, as "lib"
-            // You can give the relative path ".." as an argument to the Constructor.
-            String relativePath = "..";
-            HomeLocator tLocator = new HomeLocator("..");
-            homeDirectory = tLocator.getLocation();
+            // You can give a relative path (i.e. "..") as an argument to the Constructor.
+            final String relativePath = "..";
+            final HomeLocator locator = new HomeLocator(relativePath);
+            final File homeDirectory = locator.getLocation();
+
+            System.out.println("MyApplication is installed in: " + homeDirectory);
         }
-    :
+    
     }
 
 
